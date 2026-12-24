@@ -1,0 +1,1 @@
+{"description":"Frostline Atlas - an open-world cartography game in a frozen valley. Static files, no build step, no network requests.","license":"MIT","name":"frostline-atlas","private":true,"scripts":{"serve":"node serve.ts"},"type":"module","version":"1.0.0"}
